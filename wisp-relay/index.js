@@ -10,6 +10,6 @@ server.on("upgrade", (req, socket, head) => {
   wisp.routeRequest(req, socket, head);
 });
 
-server.listen(8080, () => {
-  console.log("Listening on port 8080");
+server.listen(10000, () => {
+  console.log("Listening on port 10000");
 });
