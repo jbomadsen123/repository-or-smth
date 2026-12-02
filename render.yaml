@@ -6,7 +6,7 @@ projects:
   - name: Production
     services:
     - type: web
-      name: Jonny Jonny yes papa
+      name: something123
       runtime: static
       repo: https://github.com/jbomadsen123/repository-or-smth
       staticPublishPath: ./
