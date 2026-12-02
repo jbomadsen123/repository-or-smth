@@ -1,0 +1,20 @@
+# Exported from Render on 2026-12-02T03:23:53Z
+version: "1"
+projects:
+- name: "1"
+  environments:
+  - name: Production
+    services:
+    - type: web
+      name: Jonny Jonny yes papa
+      runtime: static
+      repo: https://github.com/jbomadsen123/repository-or-smth
+      staticPublishPath: ./
+      headers:
+      - path: /*
+        name: Cross-Origin-Opener-Policy
+        value: same-origin
+      - path: /*
+        name: Cross-Origin-Embedder-Policy
+        value: require-corp
+      autoDeployTrigger: commit
